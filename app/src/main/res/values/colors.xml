@@ -197,4 +197,8 @@
     <color name="floating_console_content_bg">#99262626</color>
     <color name="floating_console_title_bar_bg">#cc181818</color>
 
+    <color name="console_debug">#CCBD5050</color>
+    <color name="console_verbose">#CCA48484</color>
+
+
 </resources>
